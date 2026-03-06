@@ -1,7 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/render?type=glass&color=auto&height=200&section=header&text=WoL%20Web%20Controller&fontSize=60&animation=twinkling&fontColor=ffffff" width="100%" />
-
-  <p align="center">
+ <p align="center">
     <img src="https://img.shields.io/badge/Python-3.8%2B-blue?style=for-the-badge&logo=python" />
     <img src="https://img.shields.io/badge/Flask-Web%20UI-000000?style=for-the-badge&logo=flask" />
     <img src="https://img.shields.io/badge/Docker-Supported-2496ED?style=for-the-badge&logo=docker" />
@@ -23,8 +21,6 @@
 ---
 
 ## 🛠 技术实现 (Technical Details)
-
-
 
 ### 1. 魔术包构造 (Magic Packet)
 构造标准的 **Magic Packet**，通过端口 **9** 向局域网 `255.255.255.255` 广播发送。
